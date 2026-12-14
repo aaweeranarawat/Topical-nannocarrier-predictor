@@ -1,0 +1,19 @@
+extracted records: 196
+accepted: 110  rejected: 86
+rejection rate: 43.9%
+by stage:
+stage
+judge       45
+precheck    41
+top reasons:
+reason
+pre: evidence_quote is not verbatim from the paper                                                                                                                                                                                                           36
+pre: retention_nanocarrier value not found in quote                                                                                                                                                                                                           3
+pre: fold value not found in quote                                                                                                                                                                                                                            2
+c: The quote is table rows without headers or units, so nothing in it shows that 10.159 and 4.856 are in µg/cm² (or that this column is skin retention at all).                                                                                               1
+d: The quote is a table row with no column headers, so it never says which of 7.52, 15.9 or 19.2 belongs to the niosomal gel and which belongs to the conventional gel, so assigning 19.2 to the nanocarrier and 7.52 to the comparator is not supported.     1
+c: the quote gives the values as AUC in μg/mL.h, which does not match the retention_unit "ug_g_tissue".                                                                                                                                                       1
+c: The quote is a bare table row with no column headers or units, so it does not support the ug_cm2 unit, and it also doesn't show which value belongs to the nanocarrier and which to the comparator.                                                        1
+c: the quote is a table row with no headers and no units, so it cannot support ug_cm2, and nothing shows which column is the nanocarrier and which is the comparator.                                                                                         1
+c: the quote is a bare table row with no column headers or units, so it can't confirm the ug_cm2 unit, and it doesn't show that 0.50 is the nanocarrier's value rather than the comparator's.                                                                 1
+c: the quote gives no units at all, so it can't support retention_unit "ug_g_tissue" (the values 499.80 and 6.67 do appear and are assigned to the right groups).                                                                                             1

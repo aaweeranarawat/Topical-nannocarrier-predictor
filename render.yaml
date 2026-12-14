@@ -1,0 +1,12 @@
+# Render Blueprint: free static site that serves the built dashboard (docs/).
+# The live "Ask" tab needs a local model (LM Studio) and is not available on Render; the hosted page shows recorded answers.
+services:
+  - type: web
+    name: skinretain
+    runtime: static
+    staticPublishPath: ./docs
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache

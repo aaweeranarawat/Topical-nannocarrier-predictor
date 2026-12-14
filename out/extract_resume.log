@@ -1,0 +1,96 @@
+91 papers to process (209 already done)
+  0%|          | 0/91 [00:00<?, ?it/s]                                        0%|          | 0/91 [00:01<?, ?it/s]  1%|          | 1/91 [00:01<01:32,  1.02s/it]                                                1%|          | 1/91 [00:01<01:32,  1.02s/it]  2%|▏         | 2/91 [00:01<01:19,  1.12it/s]                                                2%|▏         | 2/91 [00:02<01:19,  1.12it/s]  3%|▎         | 3/91 [00:02<01:15,  1.17it/s]                                                3%|▎         | 3/91 [00:02<01:15,  1.17it/s]                                                3%|▎         | 3/91 [00:03<01:15,  1.17it/s]  5%|▌         | 5/91 [00:03<00:56,  1.53it/s]                                                5%|▌         | 5/91 [00:03<00:56,  1.53it/s]  7%|▋         | 6/91 [00:03<00:42,  2.01it/s]                                                7%|▋         | 6/91 [00:04<00:42,  2.01it/s]  8%|▊         | 7/91 [00:04<00:47,  1.75it/s]                                                8%|▊         | 7/91 [00:04<00:47,  1.75it/s]                                                8%|▊         | 7/91 [00:05<00:47,  1.75it/s] 10%|▉         | 9/91 [00:05<00:40,  2.02it/s]                                               10%|▉         | 9/91 [00:06<00:40,  2.02it/s] 11%|█         | 10/91 [00:06<00:47,  1.70it/s]                                                11%|█         | 10/91 [00:07<00:47,  1.70it/s] 12%|█▏        | 11/91 [00:07<00:54,  1.48it/s]                                                12%|█▏        | 11/91 [00:07<00:54,  1.48it/s] 13%|█▎        | 12/91 [00:07<00:51,  1.52it/s]                                                13%|█▎        | 12/91 [00:07<00:51,  1.52it/s] 14%|█▍        | 13/91 [00:07<00:42,  1.85it/s]                                                14%|█▍        | 13/91 [00:13<00:42,  1.85it/s] 15%|█▌        | 14/91 [00:13<02:40,  2.09s/it]                                                15%|█▌        | 14/91 [00:17<02:40,  2.09s/it] 16%|█▋        | 15/91 [00:17<03:04,  2.43s/it]                                                16%|█▋        | 15/91 [00:21<03:04,  2.43s/it] 18%|█▊        | 16/91 [00:21<03:52,  3.10s/it]                                                18%|█▊        | 16/91 [00:22<03:52,  3.10s/it] 19%|█▊        | 17/91 [00:22<02:47,  2.27s/it]                                                19%|█▊        | 17/91 [00:23<02:47,  2.27s/it] 20%|█▉        | 18/91 [00:23<02:17,  1.89s/it]                                                20%|█▉        | 18/91 [00:31<02:17,  1.89s/it] 21%|██        | 19/91 [00:31<04:41,  3.91s/it]                                                21%|██        | 19/91 [00:33<04:41,  3.91s/it] 22%|██▏       | 20/91 [00:33<03:51,  3.26s/it]                                                22%|██▏       | 20/91 [00:34<03:51,  3.26s/it] 23%|██▎       | 21/91 [00:34<02:51,  2.45s/it]                                                23%|██▎       | 21/91 [00:34<02:51,  2.45s/it] 24%|██▍       | 22/91 [00:34<02:06,  1.83s/it]                                                24%|██▍       | 22/91 [00:34<02:06,  1.83s/it] 25%|██▌       | 23/91 [00:34<01:34,  1.39s/it]                                                25%|██▌       | 23/91 [00:35<01:34,  1.39s/it] 26%|██▋       | 24/91 [00:35<01:07,  1.01s/it]                                                26%|██▋       | 24/91 [00:35<01:07,  1.01s/it] 27%|██▋       | 25/91 [00:35<00:52,  1.25it/s]                                                27%|██▋       | 25/91 [00:35<00:52,  1.25it/s] 29%|██▊       | 26/91 [00:35<00:42,  1.53it/s]                                                29%|██▊       | 26/91 [00:35<00:42,  1.53it/s] 30%|██▉       | 27/91 [00:35<00:31,  2.05it/s]                                                30%|██▉       | 27/91 [00:36<00:31,  2.05it/s] 31%|███       | 28/91 [00:36<00:37,  1.67it/s]                                                31%|███       | 28/91 [00:36<00:37,  1.67it/s] 32%|███▏      | 29/91 [00:36<00:28,  2.18it/s]                                                32%|███▏      | 29/91 [00:36<00:28,  2.18it/s] 33%|███▎      | 30/91 [00:36<00:22,  2.70it/s]                                                33%|███▎      | 30/91 [00:37<00:22,  2.70it/s] 34%|███▍      | 31/91 [00:37<00:26,  2.24it/s]                                                34%|███▍      | 31/91 [00:38<00:26,  2.24it/s] 35%|███▌      | 32/91 [00:38<00:35,  1.67it/s]                                                35%|███▌      | 32/91 [00:38<00:35,  1.67it/s]                                                35%|███▌      | 32/91 [00:39<00:35,  1.67it/s] 37%|███▋      | 34/91 [00:39<00:29,  1.95it/s]                                                37%|███▋      | 34/91 [00:39<00:29,  1.95it/s]                                                37%|███▋      | 34/91 [00:40<00:29,  1.95it/s] 40%|███▉      | 36/91 [00:40<00:28,  1.93it/s]                                                40%|███▉      | 36/91 [00:40<00:28,  1.93it/s] 41%|████      | 37/91 [00:40<00:25,  2.09it/s]                                                41%|████      | 37/91 [00:42<00:25,  2.09it/s] 42%|████▏     | 38/91 [00:42<00:37,  1.43it/s]                                                42%|████▏     | 38/91 [00:42<00:37,  1.43it/s] 43%|████▎     | 39/91 [00:42<00:31,  1.66it/s]                                                43%|████▎     | 39/91 [00:42<00:31,  1.66it/s] 44%|████▍     | 40/91 [00:42<00:28,  1.78it/s]                                                44%|████▍     | 40/91 [00:43<00:28,  1.78it/s] 45%|████▌     | 41/91 [00:43<00:32,  1.55it/s]                                                45%|████▌     | 41/91 [00:44<00:32,  1.55it/s] 46%|████▌     | 42/91 [00:44<00:30,  1.62it/s]                                                46%|████▌     | 42/91 [00:44<00:30,  1.62it/s] 47%|████▋     | 43/91 [00:44<00:23,  2.03it/s]                                                47%|████▋     | 43/91 [00:45<00:23,  2.03it/s] 48%|████▊     | 44/91 [00:45<00:27,  1.71it/s]                                                48%|████▊     | 44/91 [00:46<00:27,  1.71it/s] 49%|████▉     | 45/91 [00:46<00:30,  1.50it/s]                                                49%|████▉     | 45/91 [00:47<00:30,  1.50it/s] 51%|█████     | 46/91 [00:47<00:36,  1.24it/s]                                                51%|█████     | 46/91 [00:50<00:36,  1.24it/s] 52%|█████▏    | 47/91 [00:50<01:05,  1.49s/it]                                                52%|█████▏    | 47/91 [00:51<01:05,  1.49s/it] 53%|█████▎    | 48/91 [00:51<00:55,  1.29s/it]                                                53%|█████▎    | 48/91 [00:52<00:55,  1.29s/it] 54%|█████▍    | 49/91 [00:52<00:54,  1.29s/it]                                                54%|█████▍    | 49/91 [00:53<00:54,  1.29s/it] 55%|█████▍    | 50/91 [00:53<00:48,  1.19s/it]                                                55%|█████▍    | 50/91 [00:54<00:48,  1.19s/it] 56%|█████▌    | 51/91 [00:54<00:42,  1.05s/it]                                                56%|█████▌    | 51/91 [00:56<00:42,  1.05s/it] 57%|█████▋    | 52/91 [00:56<00:52,  1.35s/it]                                                57%|█████▋    | 52/91 [00:57<00:52,  1.35s/it] 58%|█████▊    | 53/91 [00:57<00:52,  1.39s/it]                                                58%|█████▊    | 53/91 [00:58<00:52,  1.39s/it] 59%|█████▉    | 54/91 [00:58<00:46,  1.26s/it]                                                59%|█████▉    | 54/91 [00:59<00:46,  1.26s/it] 60%|██████    | 55/91 [00:59<00:39,  1.10s/it]                                                60%|██████    | 55/91 [00:59<00:39,  1.10s/it] 62%|██████▏   | 56/91 [00:59<00:29,  1.18it/s]                                                62%|██████▏   | 56/91 [01:00<00:29,  1.18it/s] 63%|██████▎   | 57/91 [01:00<00:26,  1.27it/s]                                                63%|██████▎   | 57/91 [01:00<00:26,  1.27it/s] 64%|██████▎   | 58/91 [01:00<00:22,  1.48it/s]                                                64%|██████▎   | 58/91 [01:00<00:22,  1.48it/s]                                                64%|██████▎   | 58/91 [01:01<00:22,  1.48it/s] 66%|██████▌   | 60/91 [01:01<00:15,  1.98it/s]                                                66%|██████▌   | 60/91 [01:01<00:15,  1.98it/s] 67%|██████▋   | 61/91 [01:01<00:13,  2.28it/s]                                                67%|██████▋   | 61/91 [01:02<00:13,  2.28it/s] 68%|██████▊   | 62/91 [01:02<00:14,  2.02it/s]                                                68%|██████▊   | 62/91 [01:02<00:14,  2.02it/s] 69%|██████▉   | 63/91 [01:02<00:14,  1.93it/s]                                                69%|██████▉   | 63/91 [01:03<00:14,  1.93it/s] 70%|███████   | 64/91 [01:03<00:17,  1.57it/s]                                                70%|███████   | 64/91 [01:03<00:17,  1.57it/s] 71%|███████▏  | 65/91 [01:03<00:13,  1.99it/s]                                                71%|███████▏  | 65/91 [01:04<00:13,  1.99it/s] 73%|███████▎  | 66/91 [01:04<00:15,  1.62it/s]                                                73%|███████▎  | 66/91 [01:04<00:15,  1.62it/s]                                                73%|███████▎  | 66/91 [01:05<00:15,  1.62it/s] 75%|███████▍  | 68/91 [01:05<00:09,  2.46it/s]                                                75%|███████▍  | 68/91 [01:05<00:09,  2.46it/s] 76%|███████▌  | 69/91 [01:05<00:07,  2.93it/s]                                                76%|███████▌  | 69/91 [01:05<00:07,  2.93it/s] 77%|███████▋  | 70/91 [01:05<00:07,  2.73it/s]                                                77%|███████▋  | 70/91 [01:05<00:07,  2.73it/s] 78%|███████▊  | 71/91 [01:05<00:06,  3.18it/s]                                                78%|███████▊  | 71/91 [01:06<00:06,  3.18it/s] 79%|███████▉  | 72/91 [01:06<00:06,  3.06it/s]                                                79%|███████▉  | 72/91 [01:06<00:06,  3.06it/s] 80%|████████  | 73/91 [01:06<00:06,  2.60it/s]                                                80%|████████  | 73/91 [01:07<00:06,  2.60it/s] 81%|████████▏ | 74/91 [01:07<00:06,  2.49it/s]                                                81%|████████▏ | 74/91 [01:08<00:06,  2.49it/s] 82%|████████▏ | 75/91 [01:08<00:08,  1.78it/s]                                                82%|████████▏ | 75/91 [01:08<00:08,  1.78it/s] 84%|████████▎ | 76/91 [01:08<00:07,  1.98it/s]                                                84%|████████▎ | 76/91 [01:08<00:07,  1.98it/s] 85%|████████▍ | 77/91 [01:08<00:06,  2.26it/s]                                                85%|████████▍ | 77/91 [01:09<00:06,  2.26it/s] 86%|████████▌ | 78/91 [01:09<00:05,  2.37it/s]                                                86%|████████▌ | 78/91 [01:09<00:05,  2.37it/s] 87%|████████▋ | 79/91 [01:09<00:06,  1.87it/s]                                                87%|████████▋ | 79/91 [01:14<00:06,  1.87it/s] 88%|████████▊ | 80/91 [01:14<00:19,  1.80s/it]                                                88%|████████▊ | 80/91 [01:15<00:19,  1.80s/it] 89%|████████▉ | 81/91 [01:15<00:15,  1.51s/it]                                                89%|████████▉ | 81/91 [01:16<00:15,  1.51s/it] 90%|█████████ | 82/91 [01:16<00:11,  1.33s/it]                                                90%|█████████ | 82/91 [01:17<00:11,  1.33s/it] 91%|█████████ | 83/91 [01:18<00:11,  1.39s/it]                                                91%|█████████ | 83/91 [01:18<00:11,  1.39s/it] 92%|█████████▏| 84/91 [01:18<00:07,  1.13s/it]                                                92%|█████████▏| 84/91 [01:19<00:07,  1.13s/it] 93%|█████████▎| 85/91 [01:19<00:05,  1.01it/s]                                                93%|█████████▎| 85/91 [01:20<00:05,  1.01it/s] 95%|█████████▍| 86/91 [01:20<00:04,  1.04it/s]                                                95%|█████████▍| 86/91 [01:21<00:04,  1.04it/s] 96%|█████████▌| 87/91 [01:21<00:03,  1.01it/s]                                                96%|█████████▌| 87/91 [01:29<00:03,  1.01it/s] 97%|█████████▋| 88/91 [01:29<00:09,  3.21s/it]                                                97%|█████████▋| 88/91 [01:30<00:09,  3.21s/it] 98%|█████████▊| 89/91 [01:30<00:05,  2.58s/it]                                                98%|█████████▊| 89/91 [01:36<00:05,  2.58s/it] 99%|█████████▉| 90/91 [01:36<00:03,  3.48s/it]                                                99%|█████████▉| 90/91 [01:38<00:03,  3.48s/it]100%|██████████| 91/91 [01:38<00:00,  3.21s/it]100%|██████████| 91/91 [01:38<00:00,  1.09s/it]
+PMC7999628: 0 extracted, 0 accepted, 0 rejected
+PMC7998748: 0 extracted, 0 accepted, 0 rejected
+PMC7700092: 0 extracted, 0 accepted, 0 rejected
+PMC8074965: 0 extracted, 0 accepted, 0 rejected
+PMC8150996: 0 extracted, 0 accepted, 0 rejected
+PMC8125457: 0 extracted, 0 accepted, 0 rejected
+PMC8170744: 0 extracted, 0 accepted, 0 rejected
+PMC8175053: 0 extracted, 0 accepted, 0 rejected
+PMC8230576: 0 extracted, 0 accepted, 0 rejected
+PMC8401853: 0 extracted, 0 accepted, 0 rejected
+PMC8417955: 0 extracted, 0 accepted, 0 rejected
+PMC7913730: 1 extracted, 1 accepted, 0 rejected
+PMC8467883: 0 extracted, 0 accepted, 0 rejected
+PMC7931056: 2 extracted, 2 accepted, 0 rejected
+PMC8398932: 2 extracted, 2 accepted, 0 rejected
+PMC8564756: 1 extracted, 1 accepted, 0 rejected
+PMC7284857: FAILED (ValidationError: 1 validation error for Verdict
+reason
+  Field required [type=missing, input_value={'verdict': 'reject'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing)
+PMC8615261: 0 extracted, 0 accepted, 0 rejected
+PMC8618351: 1 extracted, 0 accepted, 1 rejected
+PMC8510615: 4 extracted, 0 accepted, 4 rejected
+PMC8583856: 2 extracted, 0 accepted, 2 rejected
+PMC8689013: 0 extracted, 0 accepted, 0 rejected
+PMC8622650: 4 extracted, 0 accepted, 4 rejected
+PMC8705938: 0 extracted, 0 accepted, 0 rejected
+PMC8747354: 0 extracted, 0 accepted, 0 rejected
+PMC8002493: 6 extracted, 6 accepted, 0 rejected
+PMC8778122: 0 extracted, 0 accepted, 0 rejected
+PMC8851252: 0 extracted, 0 accepted, 0 rejected
+PMC8812756: 0 extracted, 0 accepted, 0 rejected
+PMC8871527: 0 extracted, 0 accepted, 0 rejected
+PMC8871625: 0 extracted, 0 accepted, 0 rejected
+PMC8913394: 0 extracted, 0 accepted, 0 rejected
+PMC8881439: 0 extracted, 0 accepted, 0 rejected
+PMC8923809: 0 extracted, 0 accepted, 0 rejected
+PMC8962971: 0 extracted, 0 accepted, 0 rejected
+PMC9000411: 0 extracted, 0 accepted, 0 rejected
+PMC9004496: 0 extracted, 0 accepted, 0 rejected
+PMC9004534: 0 extracted, 0 accepted, 0 rejected
+PMC8488093: 4 extracted, 0 accepted, 4 rejected
+PMC9010220: 0 extracted, 0 accepted, 0 rejected
+PMC8840156: 1 extracted, 0 accepted, 1 rejected
+PMC9032436: 0 extracted, 0 accepted, 0 rejected
+PMC9032814: 0 extracted, 0 accepted, 0 rejected
+PMC9040897: 0 extracted, 0 accepted, 0 rejected
+PMC9054353: 0 extracted, 0 accepted, 0 rejected
+PMC9055120: 0 extracted, 0 accepted, 0 rejected
+PMC8628708: 3 extracted, 3 accepted, 0 rejected
+PMC9080105: 0 extracted, 0 accepted, 0 rejected
+PMC9033127: 1 extracted, 1 accepted, 0 rejected
+PMC9105490: 0 extracted, 0 accepted, 0 rejected
+PMC9113224: 0 extracted, 0 accepted, 0 rejected
+PMC9124492: 0 extracted, 0 accepted, 0 rejected
+PMC9137723: 0 extracted, 0 accepted, 0 rejected
+PMC9140491: 0 extracted, 0 accepted, 0 rejected
+PMC9004510: 3 extracted, 3 accepted, 0 rejected
+PMC9144098: 0 extracted, 0 accepted, 0 rejected
+PMC9182010: 0 extracted, 0 accepted, 0 rejected
+PMC9183095: 0 extracted, 0 accepted, 0 rejected
+PMC8874937: 4 extracted, 0 accepted, 4 rejected
+PMC9221280: 0 extracted, 0 accepted, 0 rejected
+PMC9222905: 0 extracted, 0 accepted, 0 rejected
+PMC9061677: 2 extracted, 2 accepted, 0 rejected
+PMC9237591: 0 extracted, 0 accepted, 0 rejected
+PMC9318027: 0 extracted, 0 accepted, 0 rejected
+PMC9260901: 0 extracted, 0 accepted, 0 rejected
+PMC9090397: 2 extracted, 2 accepted, 0 rejected
+PMC9407133: 0 extracted, 0 accepted, 0 rejected
+PMC9375701: 0 extracted, 0 accepted, 0 rejected
+PMC9026025: 4 extracted, 4 accepted, 0 rejected
+PMC9458208: 0 extracted, 0 accepted, 0 rejected
+PMC9648136: 0 extracted, 0 accepted, 0 rejected
+PMC9675924: 0 extracted, 0 accepted, 0 rejected
+PMC9498398: 0 extracted, 0 accepted, 0 rejected
+PMC9689791: 0 extracted, 0 accepted, 0 rejected
+PMC9703780: 0 extracted, 0 accepted, 0 rejected
+PMC9726271: 0 extracted, 0 accepted, 0 rejected
+PMC9315618: 2 extracted, 0 accepted, 2 rejected
+PMC9680304: 0 extracted, 0 accepted, 0 rejected
+PMC9883504: 0 extracted, 0 accepted, 0 rejected
+PMC9848413: 1 extracted, 0 accepted, 1 rejected
+PMC9920178: 0 extracted, 0 accepted, 0 rejected
+PMC9960479: 0 extracted, 0 accepted, 0 rejected
+PMC9821982: 1 extracted, 1 accepted, 0 rejected
+PMC9964951: 0 extracted, 0 accepted, 0 rejected
+PMC9966456: 0 extracted, 0 accepted, 0 rejected
+PMC9967926: 0 extracted, 0 accepted, 0 rejected
+PMC9689900: 2 extracted, 2 accepted, 0 rejected
+PMC9857773: 3 extracted, 3 accepted, 0 rejected
+PMC9304580: 4 extracted, 4 accepted, 0 rejected
+PMC9968428: 2 extracted, 2 accepted, 0 rejected
+PMC9917581: 5 extracted, 5 accepted, 0 rejected

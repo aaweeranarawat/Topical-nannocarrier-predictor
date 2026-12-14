@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topical carrier retention — evidence, intervals, marine subgroup</title>
+<style>
+  :root{
+    --bg:#f6f5f1; --card:#fff; --ink:#18212b; --muted:#5d6877; --line:#e3e0d8;
+    --marine:#0e7490; --other:#7b8794; --hit:#2f6f5e; --miss:#c2410c; --accent:#1d4e89;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
+  h1{font-size:30px;line-height:1.2;margin:0 0 8px;letter-spacing:-.01em}
+  h2{font-size:20px;margin:0 0 4px}
+  .lede{color:var(--muted);max-width:760px;margin:0 0 28px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px;margin:22px 0}
+  section>p.sub{color:var(--muted);margin:0 0 18px;max-width:780px}
+  .banner{border-left:4px solid var(--miss);background:#fff7f2;border-radius:0 10px 10px 0;padding:14px 18px;margin:0 0 22px}
+  .banner b{color:var(--miss)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 6px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .stat .v{font-size:26px;font-weight:650;letter-spacing:-.01em}
+  .stat .l{font-size:12.5px;color:var(--muted)}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+  .seg button{background:#fff;border:0;padding:7px 14px;font:inherit;color:var(--muted);cursor:pointer}
+  .seg button+button{border-left:1px solid var(--line)}
+  .seg button.on{background:var(--ink);color:#fff}
+  input[type=search]{border:1px solid var(--line);border-radius:9px;padding:7px 12px;font:inherit;min-width:220px}
+  .meta{color:var(--muted);font-size:13px}
+  .tablewrap{max-height:520px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+  table{border-collapse:collapse;width:100%;font-size:12.5px}
+  th{position:sticky;top:0;background:#faf9f6;text-align:left;font-weight:600;padding:9px 7px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap}
+  th:hover{color:var(--accent)}
+  td{padding:7px 7px;border-bottom:1px solid #efede7;vertical-align:top}
+  tr.row{cursor:pointer} tr.row:hover td{background:#fbfaf7}
+  td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;border:1px solid var(--line)}
+  .tag.m{background:#e6f4f7;color:#0b5e72;border-color:#bfe2ea}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+  tr.detail td{background:#fbfaf7;color:#33404d;font-size:13px}
+  tr.detail q{display:block;margin-top:6px;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:8px;quotes:none;white-space:pre-wrap}
+  a{color:var(--accent)}
+  .plotbox{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+  svg text{font-family:inherit}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:10px 0 0}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  @media(max-width:820px){.cols{grid-template-columns:1fr}}
+  .cov{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:14px}
+  .cov .bar{flex:1;height:22px;background:#eeece6;border-radius:6px;position:relative;overflow:hidden}
+  .cov .bar span{position:absolute;inset:0 auto 0 0;border-radius:6px}
+  .cov .tick{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink)}
+  .cov b{min-width:56px;text-align:right}
+  .note{font-size:13px;color:var(--muted);margin-top:12px}
+  ul.lim{margin:8px 0 0;padding-left:20px;color:#33404d} ul.lim li{margin:4px 0}
+  .wsel{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 16px}
+  .wsel label{display:flex;flex-direction:column;font-size:12.5px;color:var(--muted);gap:4px}
+  .wsel select{font:inherit;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:7px 10px;background:#fff;min-width:170px}
+  .res{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fbfaf7}
+  .res .big{font-size:26px;font-weight:650;letter-spacing:-.01em}
+  .warn{color:var(--miss);font-weight:600}
+  td.bad{background:#fdf0e8} td.ok2{background:#eef6f2}
+  .ibar{display:flex;height:26px;border-radius:7px;overflow:hidden;margin:10px 0 6px}
+  .ibar span{display:flex;align-items:center;justify-content:center;color:#fff;font-size:12.5px}
+  footer{color:var(--muted);font-size:12.5px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Does a nanocarrier keep more drug in the skin than a plain vehicle?</h1>
+  <p class="lede">A dataset of retention comparisons extracted from the open-access literature, an uncertainty-aware model trained on it, and a prespecified look at marine-polysaccharide carriers (chitosan, alginate, carrageenan, fucoidan). Every row links to its paper, carries the sentence or table it came from, and a retrieval-grounded explanation whose claims are each backed by a verbatim quote.</p>
+
+  <div class="banner" id="banner"></div>
+  <div class="stats" id="stats"></div>
+
+  <section>
+    <h2>1 · The evidence table</h2>
+    <p class="sub">Retention enhancement ratio, RER = drug retained in skin with the nanocarrier ÷ with a matched conventional vehicle from the same study. 1× means no benefit. Click a row to see the quoted evidence.</p>
+    <div class="controls">
+      <div class="seg" id="grp"><button data-g="all" class="on">All</button><button data-g="marine">Marine carriers</button><button data-g="other">Other carriers</button></div>
+      <input type="search" id="q" placeholder="Search drug, carrier, PMCID…">
+      <span class="meta" id="count"></span>
+    </div>
+    <div class="tablewrap"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+  </section>
+
+  <section>
+    <h2>2 · Prediction intervals on held-out compounds</h2>
+    <p class="sub">Each line is one comparison whose drug was never seen in training. The bar is the model's 80% interval; the dot is what the paper reported. Dots outside their bar are misses. Axis is in fold-change (log scale).</p>
+    <div class="controls">
+      <div class="seg" id="ivmode"><button data-m="cqr" class="on">With conformal calibration</button><button data-m="raw">Raw quantile models</button></div>
+      <div class="seg" id="ivsort"><button data-s="center" class="on">Sort by interval</button><button data-s="y">Sort by observed</button></div>
+      <span class="meta" id="ivmeta"></span>
+    </div>
+    <div class="cols" style="margin-bottom:14px">
+      <div id="covbars"></div>
+      <p class="note" style="margin:0">Raw quantile regression undercovers: the regularisation that stops 300 rows from overfitting also pulls the 10th and 90th percentile predictions toward the middle. Conformal calibration, fit on held-out compounds inside each training fold, widens the band until coverage matches the claim.</p>
+    </div>
+    <div class="plotbox"><svg id="iv" width="100%"></svg></div>
+    <div class="legend"><span><i style="background:var(--hit)"></i>observed value inside interval</span><span><i style="background:var(--miss)"></i>outside</span><span><i style="background:#c9d6e4;border-radius:2px"></i>80% interval</span></div>
+  </section>
+
+  <section>
+    <h2>3 · Prespecified subgroup: marine-polysaccharide carriers</h2>
+    <p class="sub" id="marinesub"></p>
+    <div class="cols">
+      <div><svg id="forest" width="100%"></svg><div class="note">Mean ln(RER) with 95% CI (bootstrap resampling whole papers, not rows). Same-paper rows are correlated, so papers are the honest unit.</div></div>
+      <div><svg id="carr" width="100%"></svg><div class="note">Mean ln(RER) by carrier class; bar width ≈ ±1 standard error. Small classes are descriptive only.</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4 · Does the model beat the floor?</h2>
+    <p class="sub">Compound-held-out 5-fold CV: grouped by InChIKey so no molecule appears in both train and test. The floor is predicting the training mean.</p>
+    <div id="abl"></div>
+    <p class="note">A random split is within noise of the compound-held-out score for every model, so these rows carry no memorisable signal either. Reported as it came out: the extracted features do not transfer across compounds at this sample size.</p>
+  </section>
+
+  <section>
+    <h2>5 · Try a formulation: interval and the evidence behind it</h2>
+    <p class="sub">Pick a carrier, comparator and skin model. The interval is the model's 80% conformal band (calibrated within skin model). Particle size, zeta potential, PDI, encapsulation and time are treated as unknown, and reporting unit is averaged. The centre value is no better than the dataset average, so read the interval and the evidence counts, not the point.</p>
+    <div class="wsel">
+      <label>Carrier<select id="wc"></select></label>
+      <label>Compared against<select id="wp"></select></label>
+      <label>Skin model<select id="ws"></select></label>
+    </div>
+    <div class="res" id="wres"></div>
+  </section>
+
+  <section>
+    <h2>6 · Does the 80% interval hold in every group?</h2>
+    <p class="sub" id="mondsub"></p>
+    <div id="mond"></div>
+    <p class="note">Coverage in small groups is noisy and rows within a paper are correlated; only groups with at least 15 rows are shown. Shaded cells are more than 8 points from 80%.</p>
+  </section>
+
+  <section>
+    <h2>7 · Why a better model is hard: variance sits between papers</h2>
+    <p class="sub" id="iccsub"></p>
+    <div id="icc"></div>
+    <p class="note">Random-intercept model fit by REML; CIs resample whole papers. Molecule and paper effects are confounded (most molecules appear in one paper), so this is a plausible explanation for the failed compound-held-out CV, not a proof.</p>
+  </section>
+
+  <section>
+    <h2>8 · Where the evidence is thin</h2>
+    <p class="sub">Carrier × comparator cells ranked by interval width relative to the number of papers. Cells with 0 papers have never been compared in this dataset. Interval widths differ little between cells, so the ranking is driven mostly by paper count.</p>
+    <div id="gap"></div>
+  </section>
+
+  <section>
+    <h2>Limitations, stated up front</h2>
+    <ul class="lim">
+      <li>Open-access papers only — skewed toward newer work and certain journals.</li>
+      <li>Marine carriers were deliberately oversampled and still only ~4% of screened marine-carrier abstracts plausibly report retention against a conventional vehicle; the dataset does not represent the field.</li>
+      <li>Values are as reported in the papers and cannot be independently verified; publication bias likely pushes mean RER above the truth.</li>
+      <li>Units differ across papers (µg/cm², µg/g, % of dose, fold change); RER is a ratio so units cancel within a row, but rows are not interchangeable.</li>
+      <li>Several rows can come from one paper (layers, time points) and are correlated; most studies use healthy skin.</li>
+    </ul>
+  </section>
+  <footer>Extraction: LLM extractor, deterministic verbatim-quote check, then an independent LLM judge. Intervals: conformalised quantile regression. All numbers on this page come from <code>dataset.csv</code> and <code>results/</code>.</footer>
+</div>
+
+<script>
+const D = __DATA__;
+const S = D.stats, rows = D.rows;
+const $ = s => document.querySelector(s), NS = "http://www.w3.org/2000/svg";
+const fx = v => v >= 100 ? v.toFixed(0) : v >= 10 ? v.toFixed(1) : v.toFixed(2);
+const pct = v => (100*v).toFixed(1) + "%";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function el(tag, attrs, parent, text){ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; parent && parent.appendChild(e); return e; }
+const bestRmse = Math.min(...D.ablation.slice(1).map(a => a.grouped_rmse));
+
+// ---- banner + stats
+$("#banner").innerHTML = `<b>Honest headline.</b> On compounds the model has not seen, the best model's error (RMSE ${bestRmse.toFixed(2)}) is no better than predicting the average (${S.baseline.toFixed(2)}). What this work delivers is the checked dataset and <b>calibrated</b> uncertainty: raw quantile intervals cover ${pct(S.cov_raw)} of held-out results against an 80% claim; after conformal calibration they cover ${pct(S.cov_cqr)}.`;
+$("#stats").innerHTML = [[S.n,"retention comparisons"],[S.papers,"papers"],[S.mols,"unique molecules"],[S.marine_n,`marine-carrier rows (${S.marine_papers} papers)`],[pct(S.cov_cqr),"coverage of the 80% interval"]]
+  .map(([v,l]) => `<div class="stat"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
+
+// ---- 1 table
+let grp = "all", term = "", sortKey = "pmc", sortDir = 1, open = new Set();
+const cols = [["pmc","Paper"],["drug","Drug"],["carrier","Carrier"],["comp","Vs."],["nano","Carrier"],["ref","Vehicle"],["rer","RER"],["lo","80% interval"],["hit","Inside?"]];
+$("#tbl thead").innerHTML = "<tr>" + cols.map(([k,l]) => `<th data-k="${k}">${l}</th>`).join("") + "</tr>";
+document.querySelectorAll("#tbl th").forEach(th => th.onclick = () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : 1; sortKey = k; drawTable(); });
+const why = r => !r.why ? "" : `<div style="margin-top:10px"><b>Why (retrieved from the paper text, every claim quoted):</b> ${esc(r.why.text)}${r.why.answerable?"":' <span class="meta">(paper states no mechanism)</span>'}${r.why.claims.map(c=>`<q style="margin-top:6px;font-size:12.5px">${esc(c.q)} <a href="https://pmc.ncbi.nlm.nih.gov/articles/${c.pmc}/" target="_blank" rel="noopener">[${c.same?"this paper":"other study "+c.pmc}]</a></q>`).join("")}</div>`;
+const hit = r => r.ln >= r.lo && r.ln <= r.hi;
+function filtered(){ return rows.filter(r => (grp==="all" || (grp==="marine") === !!r.marine) && (!term || (r.pmc+" "+r.drug+" "+r.carrier+" "+r.material).toLowerCase().includes(term))); }
+function drawTable(){
+  const rs = filtered().sort((a,b) => { const k = sortKey; const av = k==="hit" ? +hit(a) : a[k], bv = k==="hit" ? +hit(b) : b[k]; return (av>bv?1:av<bv?-1:0)*sortDir; });
+  $("#count").textContent = `${rs.length} of ${rows.length} rows`;
+  $("#tbl tbody").innerHTML = rs.map(r => {
+    const h = hit(r);
+    let s = `<tr class="row" data-id="${r.id}"><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/${r.pmc}/" target="_blank" rel="noopener" onclick="event.stopPropagation()">${r.pmc}</a></td><td>${esc(r.drug)}</td><td><span class="tag ${r.marine?'m':''}">${esc(r.carrier.replace(/_/g,' '))}</span></td><td>${esc(r.comp)}</td><td class="num">${fx(r.nano)} <span class="meta">${esc(r.unit)}</span></td><td class="num">${fx(r.ref)}</td><td class="num"><b>${fx(r.rer)}×</b></td><td class="num">${fx(Math.exp(r.lo))}–${fx(Math.exp(r.hi))}</td><td><span class="dot" style="background:${h?'var(--hit)':'var(--miss)'}"></span>${h?'yes':'no'}</td></tr>`;
+    if (open.has(r.id)) s += `<tr class="detail"><td colspan="9"><b>${esc(r.material)}</b> · skin: ${esc(r.skin)}${r.t!=null?` · ${r.t} h`:''} · unit: ${esc(r.unit)}<q>${esc(r.quote)}</q>${why(r)}</td></tr>`;
+    return s; }).join("");
+  document.querySelectorAll("#tbl tr.row").forEach(tr => tr.onclick = () => { const id = +tr.dataset.id; open.has(id) ? open.delete(id) : open.add(id); drawTable(); });
+}
+document.querySelectorAll("#grp button").forEach(b => b.onclick = () => { grp = b.dataset.g; document.querySelectorAll("#grp button").forEach(x => x.classList.toggle("on", x===b)); drawTable(); drawIv(); });
+$("#q").oninput = e => { term = e.target.value.trim().toLowerCase(); drawTable(); drawIv(); };
+
+// ---- 2 intervals
+let ivMode = "cqr", ivSort = "center";
+document.querySelectorAll("#ivmode button").forEach(b => b.onclick = () => { ivMode = b.dataset.m; document.querySelectorAll("#ivmode button").forEach(x => x.classList.toggle("on", x===b)); drawIv(); });
+document.querySelectorAll("#ivsort button").forEach(b => b.onclick = () => { ivSort = b.dataset.s; document.querySelectorAll("#ivsort button").forEach(x => x.classList.toggle("on", x===b)); drawIv(); });
+function covBars(){
+  const mk = (label, v, color) => `<div class="cov"><span style="width:150px">${label}</span><div class="bar"><span style="width:${v*100}%;background:${color}"></span><i class="tick" style="left:80%"></i></div><b>${pct(v)}</b></div>`;
+  $("#covbars").innerHTML = mk("Raw quantile", S.cov_raw, "#d9a48f") + mk("Conformal", S.cov_cqr, "#7fb3a3") + `<div class="note" style="margin-top:2px">Black tick = the 80% the interval claims. Mean width: ${S.w_raw.toFixed(2)} raw vs ${S.w_cqr.toFixed(2)} conformal (ln units).</div>`;
+}
+function drawIv(){
+  const rs = filtered().map(r => ({...r, a: ivMode==="cqr"?r.lo:r.rlo, b: ivMode==="cqr"?r.hi:r.rhi}));
+  rs.sort((p,q) => ivSort==="y" ? p.ln-q.ln : (p.a+p.b)-(q.a+q.b));
+  const W = 960, L = 56, R = 18, T = 26, rh = 5.2, H = T + rs.length*rh + 20, x0 = -4.5, x1 = 6.5;
+  const X = v => L + (Math.max(x0,Math.min(x1,v))-x0)/(x1-x0)*(W-L-R);
+  const svg = $("#iv"); svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("height", H); svg.innerHTML = "";
+  [[-2.77,"¼×"],[-1.386,"¼×"],[0,"1× (no benefit)"],[1.386,"4×"],[2.77,"16×"],[4.16,"64×"]].forEach(([v,l],i) => { if (i===0) return;
+    el("line",{x1:X(v),x2:X(v),y1:T-6,y2:H-14,stroke:v===0?"#18212b":"#e3e0d8","stroke-width":v===0?1.4:1},svg);
+    el("text",{x:X(v),y:T-10,"text-anchor":"middle","font-size":11,fill:"#5d6877"},svg,l); });
+  el("text",{x:X(-2.77),y:T-10,"text-anchor":"middle","font-size":11,fill:"#5d6877"},svg,"¹⁄₁₆×");
+  let ok = 0;
+  rs.forEach((r,i) => { const y = T + i*rh + rh/2, h = r.ln>=r.a && r.ln<=r.b; ok += h;
+    el("line",{x1:X(r.a),x2:X(r.b),y1:y,y2:y,stroke:"#c9d6e4","stroke-width":3.2,"stroke-linecap":"round"},svg);
+    el("circle",{cx:X(r.ln),cy:y,r:2.1,fill:h?"#2f6f5e":"#c2410c"},svg); });
+  $("#ivmeta").textContent = rs.length ? `${rs.length} rows · coverage ${pct(ok/rs.length)} · mean width ${(rs.reduce((s,r)=>s+r.b-r.a,0)/rs.length).toFixed(2)}` : "no rows";
+}
+
+// ---- 3 marine
+const mg = D.marine.find(m => m.group==="marine"), ng = D.marine.find(m => m.group==="non-marine");
+$("#marinesub").innerHTML = `Declared before looking: do carriers from this source behave differently on skin? ${mg.n} marine-carrier comparisons from ${S.marine_papers} papers (almost all chitosan) versus ${ng.n} others. <b>No separation</b> — the intervals overlap, and with ${S.marine_papers} papers the subgroup is underpowered. That is a reportable answer, not a failure.`;
+(function forest(){
+  const svg = $("#forest"), W = 470, H = 170, L = 170, R = 30, x0 = -0.5, x1 = 2.2; svg.setAttribute("viewBox",`0 0 ${W} ${H}`); svg.setAttribute("height",H);
+  const X = v => L + (v-x0)/(x1-x0)*(W-L-R);
+  [0,0.69,1.386,2.08].forEach(v => { el("line",{x1:X(v),x2:X(v),y1:20,y2:H-38,stroke:v===0?"#18212b":"#e3e0d8"},svg); el("text",{x:X(v),y:H-22,"text-anchor":"middle","font-size":11,fill:"#5d6877"},svg,fx(Math.exp(v))+"×"); });
+  el("text",{x:(L+W-R)/2,y:H-6,"text-anchor":"middle","font-size":11.5,fill:"#5d6877"},svg,"mean RER (back-transformed from mean ln RER)");
+  [[mg,"Marine carriers","#0e7490",60],[ng,"Other carriers","#7b8794",110]].forEach(([g,l,c,y]) => {
+    el("text",{x:L-10,y:y+4,"text-anchor":"end","font-size":13,fill:"#18212b"},svg,`${l} (n=${g.n})`);
+    el("line",{x1:X(g.mean_ln_rer_ci_lo),x2:X(g.mean_ln_rer_ci_hi),y1:y,y2:y,stroke:c,"stroke-width":3,"stroke-linecap":"round"},svg);
+    el("circle",{cx:X(g.mean_ln_rer),cy:y,r:6,fill:c},svg);
+    el("text",{x:X(g.mean_ln_rer),y:y-12,"text-anchor":"middle","font-size":11.5,fill:c},svg,`${fx(Math.exp(g.mean_ln_rer))}× [${fx(Math.exp(g.mean_ln_rer_ci_lo))}–${fx(Math.exp(g.mean_ln_rer_ci_hi))}]`); });
+})();
+(function carriers(){
+  const cs = D.carriers.filter(c => c["count"]>=3).sort((a,b) => b["mean"]-a["mean"]);
+  const svg = $("#carr"), W = 470, rh = 24, H = 20 + cs.length*rh + 26, L = 130, R = 44, x0 = -0.3, x1 = 2.9; svg.setAttribute("viewBox",`0 0 ${W} ${H}`); svg.setAttribute("height",H);
+  const X = v => L + (v-x0)/(x1-x0)*(W-L-R);
+  el("line",{x1:X(0),x2:X(0),y1:8,y2:H-24,stroke:"#18212b"},svg);
+  cs.forEach((c,i) => { const y = 14 + i*rh, col = c.marine ? "#0e7490" : "#9aa5b1";
+    el("text",{x:L-8,y:y+12,"text-anchor":"end","font-size":12.5,fill:"#18212b"},svg,`${c.carrier.replace(/_/g," ")} (${c["count"]})`);
+    el("rect",{x:Math.min(X(0),X(c["mean"])),y:y+2,width:Math.abs(X(c["mean"])-X(0)),height:14,rx:3,fill:col},svg);
+    const se = c.sem || 0; el("line",{x1:X(c["mean"]-se),x2:X(c["mean"]+se),y1:y+9,y2:y+9,stroke:"#18212b","stroke-width":1.2},svg);
+    el("text",{x:X(c["mean"]+se)+6,y:y+13,"font-size":11.5,fill:"#5d6877"},svg,fx(Math.exp(c["mean"]))+"×"); });
+  el("text",{x:X(0),y:H-8,"text-anchor":"middle","font-size":11,fill:"#5d6877"},svg,"1× = no benefit");
+})();
+
+// ---- 4 ablation
+(function(){
+  const mx = Math.max(...D.ablation.map(a => Math.max(a.grouped_rmse + a.grouped_rmse_sd, a.random_rmse)), 1.3), base = D.ablation[0].grouped_rmse;
+  $("#abl").innerHTML = `<table><thead><tr><th>Model</th><th>Compound-held-out RMSE</th><th></th><th>R²</th><th>Random-split RMSE</th></tr></thead><tbody>` +
+    D.ablation.map((a,i) => { const w = a.grouped_rmse/mx*100, b = base/mx*100, better = a.grouped_rmse < base;
+      return `<tr><td>${esc(a.model)}${i===0?' <span class="meta">(the floor)</span>':''}</td><td class="num">${a.grouped_rmse.toFixed(3)} ± ${a.grouped_rmse_sd.toFixed(2)}</td><td style="width:34%"><div style="position:relative;height:14px;background:#eeece6;border-radius:4px"><div style="height:14px;width:${w}%;background:${i===0?'#7b8794':better?'#2f6f5e':'#c9a28f'};border-radius:4px"></div><div style="position:absolute;left:${b}%;top:-2px;height:18px;width:2px;background:#18212b"></div></div></td><td class="num">${a.grouped_r2.toFixed(2)}</td><td class="num">${a.random_rmse.toFixed(3)}</td></tr>`; }).join("") + `</tbody></table>`;
+})();
+
+// ---- 5 widget
+(function(){
+  const G = D.grid, uniq = k => [...new Set(G.map(g => g[k]))].sort();
+  const fill = (id, vals, def) => { $(id).innerHTML = vals.map(v => `<option value="${v}" ${v===def?"selected":""}>${esc(v.replace(/_/g," "))}</option>`).join(""); };
+  fill("#wc", uniq("c"), "chitosan"); fill("#wp", uniq("p"), "solution"); fill("#ws", uniq("s"), "rat");
+  function draw(){
+    const c = $("#wc").value, p = $("#wp").value, s = $("#ws").value, g = G.find(x => x.c===c && x.p===p && x.s===s);
+    const nm = v => v.replace(/_/g," ");
+    let sup;
+    if (g.n > 0) sup = `${g.n} row${g.n>1?"s":""} from ${g.np} paper${g.np>1?"s":""} have exactly this combination (observed mean RER ${fx(Math.exp(g.obs))}×).`;
+    else if (g.ncc > 0) sup = `<span class="warn">No rows with this skin model.</span> This carrier was compared against ${nm(p)} in ${g.npcc} paper${g.npcc>1?"s":""} (${g.ncc} rows) on other skin models.`;
+    else sup = `<span class="warn">Never observed.</span> ${nm(c)} against ${nm(p)} does not appear in the dataset: the interval is an extrapolation, treat it as a guess.`;
+    const W = 700, L = 14, R = 14, x0 = -4.5, x1 = 6.5, X = v => L + (Math.max(x0,Math.min(x1,v))-x0)/(x1-x0)*(W-L-R);
+    const svg = document.createElementNS(NS,"svg"); svg.setAttribute("viewBox",`0 0 ${W} 74`); svg.setAttribute("width","100%");
+    [[-2.77,"1/16×"],[-1.386,"¼×"],[0,"1× (no benefit)"],[1.386,"4×"],[2.77,"16×"],[4.16,"64×"]].forEach(([v,l]) => { el("line",{x1:X(v),x2:X(v),y1:14,y2:52,stroke:v===0?"#18212b":"#e3e0d8"},svg); el("text",{x:X(v),y:66,"text-anchor":"middle","font-size":11,fill:"#5d6877"},svg,l); });
+    el("line",{x1:X(g.lo),x2:X(g.hi),y1:33,y2:33,stroke:"#9db8d6","stroke-width":10,"stroke-linecap":"round"},svg);
+    el("line",{x1:X(S.mean_ln),x2:X(S.mean_ln),y1:20,y2:46,stroke:"#7b8794","stroke-dasharray":"3 3"},svg);
+    el("circle",{cx:X(g.pred),cy:33,r:5,fill:"#1d4e89"},svg);
+    if (g.n > 0) el("path",{d:`M${X(g.obs)} 24 l6 9 l-6 9 l-6 -9 z`,fill:"#c2410c"},svg);
+    $("#wres").innerHTML = `<div class="big">${fx(Math.exp(g.pred))}× <span class="meta" style="font-size:14px;font-weight:400">model centre &nbsp;·&nbsp; 80% interval ${fx(Math.exp(g.lo))}× to ${fx(Math.exp(g.hi))}×</span></div><div class="note" style="margin:6px 0 8px">${sup}</div>`;
+    $("#wres").appendChild(svg);
+    const lg = document.createElement("div"); lg.className = "legend"; lg.innerHTML = `<span><i style="background:#9db8d6"></i>80% interval</span><span><i style="background:#1d4e89"></i>model centre</span><span><i style="background:#7b8794"></i>dataset average (${fx(Math.exp(S.mean_ln))}×)</span>${g.n>0?'<span><i style="background:#c2410c"></i>observed mean for this combination</span>':''}`; $("#wres").appendChild(lg);
+  }
+  ["#wc","#wp","#ws"].forEach(id => $(id).onchange = draw); draw();
+})();
+
+// ---- 6 coverage by group
+(function(){
+  const M = D.mond, ov = v => { const r = M.filter(m => m.by===v), n = r.reduce((a,m)=>a+m.n,0); return [r.reduce((a,m)=>a+m.n*m.cov_global,0)/n, r.reduce((a,m)=>a+m.n*m.cov_mondrian,0)/n]; };
+  const o = ov("skin_model");
+  $("#mondsub").innerHTML = `Calibrating one correction for everyone gives ${pct(o[0])} overall coverage (mean of 10 random calibration splits; the headline ${pct(S.cov_cqr)} is a single split). Calibrating separately within each group (Mondrian conformal) changes coverage inside groups, at the price of wider intervals where a group is harder. Porcine ear skin is the clearest case: it is under-covered with a shared correction.`;
+  const names = {carrier_class:"Carrier class", comparator_type:"Comparator", skin_model:"Skin model"};
+  const cell = v => `<td class="num ${Math.abs(v-0.8)>0.08?'bad':''}">${pct(v)}</td>`;
+  let h = `<table><thead><tr><th>Group</th><th>Rows</th><th>Papers</th><th>Shared calibration</th><th>Within-group calibration</th><th>Width: shared → within-group</th></tr></thead><tbody>`;
+  for (const v of ["skin_model","comparator_type","carrier_class"]) {
+    h += `<tr><td colspan="6" style="background:#faf9f6;font-weight:600">${names[v]}</td></tr>`;
+    M.filter(m => m.by===v && m.n>=15).sort((a,b)=>b.n-a.n).forEach(m => { h += `<tr><td>${esc(m.group.replace(/_/g," "))}</td><td class="num">${m.n}</td><td class="num">${m.papers}</td>${cell(m.cov_global)}${cell(m.cov_mondrian)}<td class="num">${m.width_global.toFixed(2)} → ${m.width_mondrian.toFixed(2)}</td></tr>`; });
+  }
+  $("#mond").innerHTML = h + "</tbody></table>";
+})();
+
+// ---- 7 ICC
+(function(){
+  const I = D.icc, b = I.icc*100;
+  $("#iccsub").innerHTML = `About <b>${Math.round(b)}%</b> of the variation in ln(RER) is between papers (ICC ${I.icc.toFixed(2)}, 95% CI ${I.icc_lo.toFixed(2)}–${I.icc_hi.toFixed(2)}); after accounting for comparator, skin model, carrier class and unit it is still ${I.icc_adj.toFixed(2)} (${I.adj_lo.toFixed(2)}–${I.adj_hi.toFixed(2)}). The same compound-and-carrier choice gives different RER in different labs. Those four factors explain only ${Math.round(I.fixed_r2*100)}% of the variance in-sample.`;
+  $("#icc").innerHTML = `<div class="ibar"><span style="width:${b}%;background:#1d4e89">between papers ${Math.round(b)}%</span><span style="width:${100-b}%;background:#9aa5b1">within a paper ${Math.round(100-b)}%</span></div><div class="meta">Total sd of ln(RER) ${I.total_sd.toFixed(2)}; within-paper sd ${I.within_sd.toFixed(2)}.</div>`;
+})();
+
+// ---- 8 gaps
+(function(){
+  let h = `<table><thead><tr><th>Carrier</th><th>Compared against</th><th>Papers</th><th>Rows</th><th>Interval width</th></tr></thead><tbody>`;
+  D.gap.forEach(r => { h += `<tr><td><span class="tag ${r.marine?'m':''}">${esc(r.carrier.replace(/_/g," "))}</span></td><td>${esc(r.comp.replace(/_/g," "))}</td><td class="num ${r.papers===0?'bad':''}">${r.papers}</td><td class="num">${r.rows}</td><td class="num">${r.width.toFixed(2)}</td></tr>`; });
+  $("#gap").innerHTML = h + "</tbody></table>";
+})();
+
+covBars(); drawTable(); drawIv();
+</script>
+</body>
+</html>

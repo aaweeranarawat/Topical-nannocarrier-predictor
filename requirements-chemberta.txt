@@ -1,0 +1,4 @@
+# Optional: ChemBERTa rung of the ablation in model.py (without it, model.py skips that rung with --no-chemberta).
+-r requirements.txt
+torch>=2.3
+transformers>=4.44

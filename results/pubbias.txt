@@ -1,0 +1,17 @@
+1. HEADLINE (all rows, no +/- needed)
+   RER > 1 in 90.8% of 314 rows; mean ln RER 1.06; median RER 2.74
+   Under no benefit and no selection, about half of comparisons would fall below 1.
+   Paper-level: 91% of 140 papers have mean ln RER > 0
+
+2. SMALL-STUDY EFFECT  (174 of 314 rows with both +/- values; 75 papers)
+   Regress ln RER on se_proxy (PET-style / Egger-type). Slope > 0 means noisier comparisons report larger effects.
+   slope 0.68, paper-cluster 95% CI [-0.72, 2.35]; intercept (ln RER at se->0) 0.74
+   Spearman(se_proxy, ln RER) = 0.16 (p=0.0298; ignores clustering, so treat p as optimistic)
+   more precise half: mean ln RER 0.75 (n=87);  noisier half: 1.05 (n=87)
+   median se_proxy 0.18  (vs ln RER spread sd 1.00)
+
+3. CAVEATS
+   - se_proxy is built from SD/SEM as printed (mixed, rarely labelled) and an unknown n, so it is a noise proxy, not a true standard error.
+   - Only ~55% of rows qualify (174 of 314); papers that print +/- may differ from those that do not.
+   - A positive slope is consistent with selective reporting but is not proof: real effects can also vary with assay noise.
+   - Mean RER inflation is a reason to read the model's baseline (mean ln RER ~1) as optimistic for a NEW formulation.

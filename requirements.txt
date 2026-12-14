@@ -1,0 +1,14 @@
+# Core: dashboard build, analyses, agent, server, tests. Exact versions that produced the results: requirements-lock.txt
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+lightgbm>=4.5
+matplotlib>=3.9
+requests>=2.32
+pydantic>=2.8
+tqdm>=4.66
+rdkit>=2024.9
+# Only needed to re-run extraction / RAG explanations (spends API credits; the outputs are already in out/).
+# Importing it is also needed by extract.py, so it is listed here.
+anthropic>=0.40

@@ -1,0 +1,17 @@
+[project]
+name = "skinretain"
+version = "0.1.0"
+description = "Evidence base, calibrated intervals and a tool-using assistant for nanocarrier skin retention"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 110
+exclude = [".venv", "papers", "out", "results", "docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP", "SIM", "I"]
+ignore = ["E501", "E701", "E702", "E731", "SIM108", "B905", "I001", "SIM115"]   # SIM115: short-lived CLI scripts; files are closed when the temporary is collected
+
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402"]

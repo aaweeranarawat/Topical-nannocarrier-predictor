@@ -1,0 +1,18 @@
+VARIANCE DECOMPOSITION OF ln RER  (n=314 rows, 140 papers, 115 molecules; total variance 1.00, sd 1.00)
+
+(A) random paper intercept, no covariates
+    between-paper variance 0.45, within-paper 0.53  ->  ICC 0.46  (paper-cluster 95% CI [0.24, 0.66])
+    i.e. about 46% of the variation in ln RER is between papers; within-paper sd is 0.72 vs total sd 1.00
+
+(B) + fixed effects (comparator, skin model, carrier class, unit)
+    between-paper variance 0.40, within-paper 0.53  ->  residual ICC 0.43  (95% CI [0.11, 0.62])
+    fixed effects explain 12% of total variance in-sample (marginal R2, optimistic: 23 parameters on 314 rows)
+
+(C) random MOLECULE intercept, no covariates (the unit the CV holds out)
+    ICC 0.31 (95% CI [0.12, 0.50]); 27 of 115 molecules appear in more than one paper, so molecule and paper effects are largely confounded
+
+WHAT IT MEANS
+  - A large between-paper share means the outcome depends heavily on each study's setup (skin source, assay, vehicle, units, time),
+    which a molecule/carrier model cannot see. This is a plausible reason compound-held-out CV does not beat the mean; it is not proof.
+  - Caveats: REML on 314 rows, normal random effects (residuals are heavy-tailed), one random intercept (no paper x carrier effects),
+    bootstrap CIs resample whole papers. Single-row papers contribute to within-paper variance only through the fixed-effect fit.

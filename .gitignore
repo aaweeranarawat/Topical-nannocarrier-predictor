@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# secrets / local state
+.env
+*.key
+.anthropic_key
+out/spend.json
+# large or regenerable
+papers/
+results/rag_index.pkl
+results/chemberta_cache.npy
+# keep the built site and the data it embeds
+!docs/
+
+# working notes and superseded output (kept locally, not published)
+BUILD.md
+STATUS.md
+spot_check.md
+/index.html

@@ -1,0 +1,28 @@
+1. ERROR METRICS (compound-held-out, ln RER units)
+   model  RMSE 1.053  MAE 0.782
+   mean   RMSE 1.007  MAE 0.730
+   paired paper-cluster bootstrap, MSE(model) - MSE(mean): +0.095  95% CI [-0.051, +0.235]  -> no detectable difference
+
+2. PERMUTATION TEST (do predictions carry any information about y?)
+   observed RMSE 1.053; permuted-label RMSE mean 1.152; p(null<=obs) = 0.000
+   Spearman rho(pred, y) = 0.227 (p=0.000)
+
+3. RESIDUAL DIAGNOSTICS
+   mean residual -0.019, sd 1.053, skew +0.31, excess kurtosis +2.26
+   Shapiro-Wilk W=0.972 p=7.2e-06  (non-normal)
+   Anderson-Darling A2=1.85 (5% critical 0.75)
+   Breusch-Pagan LM=0.60 p=0.437  (no evidence of heteroscedasticity)
+   Durbin-Watson: not applicable (rows are not a time/space series)
+
+4. EXTRAPOLATION / DOMAIN
+   predictions span -0.69..2.61 but observed y spans -3.47..5.20: model never predicts beyond 0.14..1.92 (5th-95th pct)
+   observed y outside the model's 5th-95th prediction range: 27%
+
+5. CLASSIFICATION VIEW (does the carrier help? RER>1, i.e. ln RER>0), score = predicted ln RER
+   positives 285/314 = 90.8%  -> always-'yes' accuracy 90.8%
+   ROC-AUC 0.700
+   cutoff pred>0.0: acc 87.9% precision 91.0% recall 96.1% F1 0.94
+   cutoff pred>0.5: acc 81.8% precision 92.5% recall 87.0% F1 0.90
+   cutoff pred>1.0: acc 60.2% precision 94.9% recall 59.3% F1 0.73
+
+6. NOT APPLICABLE: adjusted R2 / AIC / BIC (tree/ridge models on resampled folds, not nested OLS specs; the CV ladder does this job)

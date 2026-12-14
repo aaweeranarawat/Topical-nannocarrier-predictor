@@ -1,0 +1,22 @@
+SELECTIVITY RATIO  (rows with both permeation values >0: 113 of 314; 57 papers)
+  SR = RER / PER;  ln SR > 0 means retention gained more than permeation.
+  mean ln SR 0.40  paper-cluster 95% CI [0.10, 0.72];  median SR 1.33
+  SR > 1 in 65% of rows;  RER > 1 in 89%;  PER > 1 in 76%
+  Spearman(ln RER, ln PER) = 0.44 (p=9.06e-07): carriers that raise retention also tend to raise permeation
+
+  by carrier class (n rows / n papers / mean ln SR / median SR):
+    NLC                 15   9     0.12    1.12
+    PLGA                 4   1     2.11    8.91
+    chitosan             8   5     1.26    4.50
+    ethosome            16   9     0.15    1.07
+    liposome            12   4     0.05    1.03
+    nanoemulsion        26  11     0.11    1.22
+    niosome              6   5     1.33    2.61
+    other                8   6     1.16    3.94
+    transfersome        16   9     0.17    1.11
+
+  marine rows 8 (5 papers), other 105 (52 papers)
+    mean ln SR marine 1.26 [0.53 2.25]  vs other 0.34 [0.03 0.68]
+
+  Caveats: permeation unit/time is not stored (assumed matched within a row); permeation and retention may be at different timepoints;
+  rows in a paper are correlated (CIs resample papers); fold-change-only rows use the fold for both ratios.

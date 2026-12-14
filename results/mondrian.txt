@@ -1,0 +1,41 @@
+MONDRIAN CONFORMAL  (formulation-only LGBM quantiles; compound-held-out 5-fold; 10 calibration-split repeats; target 80%; n=314)
+  overall coverage  global 81.5% | carrier_class 80.8% | comparator_type 82.2% | skin_model 81.0%
+  mean width        global 2.49 | carrier_class 2.58 | comparator_type 2.69 | skin_model 2.71
+
+  by carrier_class  (groups with n>=15 used for the gap summary; <10 calibration rows -> global fallback)
+    group                     n papers  global cov  Mondrian cov  glob w  mond w
+    NLC                      55     27       85.1%         84.0%    2.40    2.53
+    PLGA                     17      6       73.5%         74.7%    2.91    2.95
+    SLN                       7      6       44.3%         44.3%    2.41    2.41
+    carrageenan               1      1      100.0%        100.0%    3.79    3.79
+    chitosan                 21      9       80.5%         81.9%    2.69    2.71
+    ethosome                 40     20       82.5%         80.2%    2.66    2.72
+    liposome                 47     21       81.1%         81.5%    2.22    2.46
+    nanoemulsion             56     24       83.6%         81.1%    2.34    2.37
+    niosome                  15     10       92.0%         92.0%    2.63    2.63
+    other                    26     16       82.3%         82.7%    2.57    2.74
+    polymeric_other           5      3       54.0%         54.0%    2.32    2.32
+    transfersome             24     12       82.1%         82.1%    2.61    2.60
+    mean |coverage - 80%| over groups with n>=15:  global 0.040  Mondrian 0.034  (n groups 9)
+
+  by comparator_type  (groups with n>=15 used for the gap summary; <10 calibration rows -> global fallback)
+    group                     n papers  global cov  Mondrian cov  glob w  mond w
+    conventional_other       14      6       96.4%         96.4%    2.27    2.27
+    free_drug_suspension     51     23       78.0%         82.2%    2.48    3.11
+    gel                      84     45       81.2%         80.0%    2.26    2.31
+    ointment                  4      2       80.0%         80.0%    2.17    2.17
+    plain_cream              31     21       81.6%         81.9%    2.46    2.64
+    solution                130     61       81.4%         82.2%    2.68    2.85
+    mean |coverage - 80%| over groups with n>=15:  global 0.015  Mondrian 0.016  (n groups 4)
+
+  by skin_model  (groups with n>=15 used for the gap summary; <10 calibration rows -> global fallback)
+    group                     n papers  global cov  Mondrian cov  glob w  mond w
+    human_cadaver            33     17       88.8%         87.6%    2.49    2.49
+    mouse                    36     17       92.2%         89.7%    2.41    2.24
+    other                    60     34       80.5%         82.7%    2.54    3.11
+    porcine_ear              65     30       70.2%         75.2%    2.79    3.69
+    rat                     120     50       82.8%         78.8%    2.32    2.17
+    mean |coverage - 80%| over groups with n>=15:  global 0.068  Mondrian 0.052  (n groups 5)
+
+  Reading it: coverage per group is noisy when a group has few rows or papers (rows within a paper are correlated);
+  differences of a few points in small groups are not evidence. The test is whether Mondrian narrows the gap in the BIG groups.

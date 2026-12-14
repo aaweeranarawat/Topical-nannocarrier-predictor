@@ -1,0 +1,4 @@
+nominal coverage target: 80%
+raw quantile models      coverage 52.9%   mean width 1.274
++ conformal calibration  coverage 77.7%   mean width 2.374
+(model: formulation only + LGBM; compound-held-out, pooled over 5 folds, n=314)

@@ -1,0 +1,19 @@
+extracted records: 437
+accepted: 349  rejected: 88
+rejection rate: 20.1%
+by stage:
+stage
+judge       68
+precheck    20
+top reasons:
+reason
+pre: fold value not found in quote                                                                                                                                                       9
+pre: retention_nanocarrier value not found in quote                                                                                                                                      8
+pre: evidence_quote is not verbatim from the paper                                                                                                                                       3
+c: the quote gives amounts in μg with no per-area normalization, but the record's retention_unit is ug_cm2 (μg/cm²).                                                                     1
+c: The quote gives skin deposition in mg (an absolute amount), which does not match the retention_unit "ug_g_tissue".                                                                    1
+c: the quote gives the values in mg/cm2, but retention_unit is recorded as ug_cm2.                                                                                                       1
+c: The quote gives no units for the values, and it doesn't say what the second set of 2/6/12 h columns measures, so neither ug_cm2 nor 62.74 vs 6.58 as retention can be confirmed.      1
+c: The quote gives no units for these values (and doesn't say which column group is skin retention), so it can't confirm the retention_unit of ug_cm2.                                   1
+c: The quote never gives units (µg/cm² or anything else), and it doesn't say which of the two 2/6/12 h column groups is skin retention, so the quote doesn't support the ug_cm2 unit.    1
+c: The quote gives no units at all, so it can't confirm ug_cm2, and it doesn't say which of the two 2 h/6 h/12 h column groups (where 25.54 and 6.58 appear) measures skin retention.    1
