@@ -227,12 +227,12 @@
         <li>± SD/SEM label and replicate n are paper-level text guesses; <span id="sefill"></span></li></ul></div>
     </div>
     <div class="card"><h2>Reproduce</h2>
-      <pre class="mono" style="background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow:auto;margin:0">python extract.py            # needs ANTHROPIC_API_KEY (already run; outputs are in out/)
-python normalize.py          # -> dataset.csv  (incl. ± columns)
-python model.py              # ablation, conformal intervals, marine subgroup
-python mondrian.py; python mixed_effects.py; python selectivity.py; python pubbias.py; python interval_grid.py
-python build_site.py         # -> docs/index.html
-python serve.py              # local site + live "Ask" tab (needs LM Studio: lms server start)</pre></div>
+      <pre class="mono" style="background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow:auto;margin:0">python -m extraction.extract            # needs ANTHROPIC_API_KEY (already run; outputs are in out/)
+python -m extraction.normalize          # -> dataset.csv  (incl. ± columns)
+python -m analysis.model              # ablation, conformal intervals, marine subgroup
+python -m analysis.mondrian; python -m analysis.mixed_effects; python -m analysis.selectivity; python -m analysis.pubbias; python -m analysis.interval_grid
+python -m dashboard.build_site         # -> docs/index.html
+python -m assistant.serve              # local site + live "Ask" tab (needs LM Studio: lms server start)</pre></div>
   </section>
 </main>
 <footer>All numbers on this page come from <code>dataset.csv</code> and <code>results/</code>. Intervals: conformalised quantile regression. Evidence rows are quote-linked to their source papers on PubMed Central.</footer>
@@ -463,14 +463,14 @@ async function ask(q) {
   } catch (e) { wait.innerHTML = `<span class="warn">Could not reach the agent.</span> <span class="meta">${esc(e.message)}</span>`; }
   $("#askbtn").disabled = false;
 }
-function showRecorded(i) { const e = D.examples[i]; addMsg("u", esc(e.q)); addMsg("a", answerHtml(e.a, e.trace, e.verified, e.sec, {}) + `<div class="meta" style="margin-top:6px">Recorded answer from the local model. Run <code>python serve.py</code> to ask your own questions.</div>`); }
+function showRecorded(i) { const e = D.examples[i]; addMsg("u", esc(e.q)); addMsg("a", answerHtml(e.a, e.trace, e.verified, e.sec, {}) + `<div class="meta" style="margin-top:6px">Recorded answer from the local model. Run <code>python -m assistant.serve</code> to ask your own questions.</div>`); }
 async function initAsk() {
   try { const r = await fetch("/api/status", {cache: "no-store"}); const j = await r.json(); live = !!(j && j.llm); $("#askstatus").innerHTML = live ? `<span class="dot" style="background:var(--good)"></span>Live · ${esc(j.model)}` : `<span class="dot" style="background:var(--warn)"></span>Server up, model not loaded`; }
   catch (e) { live = false; $("#askstatus").innerHTML = `<span class="dot" style="background:#98a2b3"></span>Offline · recorded answers`; }
   const ex = D.examples; $("#sugg").innerHTML = ex.map((e, i) => `<button data-i="${i}">${esc(e.q.length > 70 ? e.q.slice(0, 68) + "…" : e.q)}</button>`).join("");
   $$("#sugg button").forEach(b => b.onclick = () => live ? ask(ex[+b.dataset.i].q) : showRecorded(+b.dataset.i));
-  $("#asknote").textContent = live ? "Runs on your machine through LM Studio. No data leaves it." : `Static page: showing ${ex.length} recorded answers${D.agent ? ` (agent eval: ${D.agent.passed}/${D.agent.cases} behaviour checks passed, ${D.agent.verified}/${D.agent.cases} answers fully verified)` : ""}. Clone the repo and run python serve.py to ask live.`;
-  $("#askform").onsubmit = e => { e.preventDefault(); const q = $("#askq").value; $("#askq").value = ""; live ? ask(q) : addMsg("a", '<span class="warn">Live agent is offline.</span> <span class="meta">Start it with <code>lms server start</code> and <code>python serve.py</code>, or click a recorded question above.</span>'); };
+  $("#asknote").textContent = live ? "Runs on your machine through LM Studio. No data leaves it." : `Static page: showing ${ex.length} recorded answers${D.agent ? ` (agent eval: ${D.agent.passed}/${D.agent.cases} behaviour checks passed, ${D.agent.verified}/${D.agent.cases} answers fully verified)` : ""}. Clone the repo and run python -m assistant.serve to ask live.`;
+  $("#askform").onsubmit = e => { e.preventDefault(); const q = $("#askq").value; $("#askq").value = ""; live ? ask(q) : addMsg("a", '<span class="warn">Live agent is offline.</span> <span class="meta">Start it with <code>lms server start</code> and <code>python -m assistant.serve</code>, or click a recorded question above.</span>'); };
 }
 
 /* ---------- methods + routing ---------- */
